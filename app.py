@@ -319,4 +319,4 @@ with gr.Blocks(css=custom_css, title="BolAI - Cultural AI Assistant", theme=gr.t
     """)
 
 if __name__ == "__main__":
-    demo.launch(server_name="127.0.0.1", server_port=7860, share=True, show_error=True)
+    demo.launch(show_error=True)

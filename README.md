@@ -6,7 +6,7 @@
 [![Gradio](https://img.shields.io/badge/Gradio-4.0+-orange.svg)](https://gradio.app)
 [![Gemini](https://img.shields.io/badge/Google-Gemini%202.0-green.svg)](https://ai.google.dev)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Hugging Face](https://img.shields.io/badge/🤗-Hugging%20Face-yellow)]
+[![Hugging Face](https://img.shields.io/badge/🤗-Hugging%20Face-yellow)](https://huggingface.co/spaces/Yakhilesh/bolai)
 
 ## 🎯 The Problem I Solve
 
@@ -45,6 +45,9 @@ Most AI tools give culturally-blind responses:
 ---
 
 ## 🚀 Quick Start Guide
+
+### 🌍 Try Live Demo
+**Hugging Face Spaces:** [https://huggingface.co/spaces/Yakhilesh/bolai](https://huggingface.co/spaces/Yakhilesh/bolai)
 
 ### 💻 Local Installation
 
