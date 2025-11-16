@@ -1,0 +1,7 @@
+{
+  "prompts.startup_pitch": "નાના વેપારીઓ માટે fintech startup નો 2 મિનિટનો elevator pitch લખો। ગુજરાતના બજાર અને ગુજરાતી વેપારી સમુદાયની સમસ્યાઓનો ઉલ્લેખ કરો।",
+  "prompts.property_desc": "અમદાવાદમાં 2BHK ફ્લેટ માટે આકર્ષક property listing બનાવો। સ્થાનિક સુવિધાઓ અને અમદાવાદની connectivity વિશે લખો।",
+  "prompts.app_review": "Food delivery service માટે વિસ્તૃત app store review લખો। ગુજરાતી ખાણા અને delivery અનુભવ વિશે જણાવો।",
+  "prompts.food_order": "રેસ્ટોરન્ટને custom order modification માટે મિત્રતાપૂર્ણ સંદેશ લખો। સ્થાનિક ગુજરાતી ખાણાની પસંદગીનો ઉલ્લેખ કરો।",
+  "prompts.course_welcome": "Digital marketing course માં જોડાતા વિદ્યાર્થીઓ માટે સ્વાગત સંદેશ લખો। ગુજરાતના બજારના સંદર્ભમાં।"
+}

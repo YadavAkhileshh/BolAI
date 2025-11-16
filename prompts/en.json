@@ -1,0 +1,7 @@
+{
+  "prompts.startup_pitch": "Write a 2-minute elevator pitch for a fintech startup targeting small business owners.",
+  "prompts.property_desc": "Create a compelling property listing description for a 2BHK apartment in a metropolitan area.",
+  "prompts.app_review": "Write a detailed app store review for a food delivery service, mentioning both pros and cons.",
+  "prompts.food_order": "Compose a friendly message to a restaurant explaining a custom order modification request.",
+  "prompts.course_welcome": "Write a welcome message for students joining an online digital marketing course."
+}

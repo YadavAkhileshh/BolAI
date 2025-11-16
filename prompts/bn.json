@@ -1,0 +1,7 @@
+{
+  "prompts.startup_pitch": "ছোট ব্যবসায়ীদের জন্য একটি fintech startup-এর ২ মিনিটের elevator pitch লিখুন। স্থানীয় বাজার এবং বাংলা ব্যবসায়িক পরিবেশের কথা উল্লেখ করুন।",
+  "prompts.property_desc": "মেট্রো শহরে ২BHK অ্যাপার্টমেন্টের জন্য আকর্ষণীয় property listing তৈরি করুন। স্থানীয় সুবিধা এবং connectivity সম্পর্কে লিখুন।",
+  "prompts.app_review": "Food delivery service-এর জন্য বিস্তারিত app store review লিখুন। বাংলা খাবার এবং delivery অভিজ্ঞতার কথা উল্লেখ করুন।",
+  "prompts.food_order": "রেস্তোরাঁকে custom order modification-এর জন্য বন্ধুত্বপূর্ণ বার্তা লিখুন। স্থানীয় খাবারের পছন্দের কথা উল্লেখ করুন।",
+  "prompts.course_welcome": "Digital marketing course-এ যোগদানকারী ছাত্রদের জন্য স্বাগত বার্তা লিখুন। বাংলা বাজারের প্রেক্ষাপটে।"
+}

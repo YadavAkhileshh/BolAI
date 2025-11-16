@@ -1,0 +1,7 @@
+{
+  "prompts.startup_pitch": "சிறு வணிகர்களுக்கான fintech startup-க்கு 2 நிமிட elevator pitch எழுதுங்கள். உள்ளூர் சந்தை மற்றும் தமிழ் வணிக சூழலைப் பற்றி குறிப்பிடுங்கள்.",
+  "prompts.property_desc": "பெரு நகரத்தில் 2BHK அபார்ட்மெண்டுக்கு கவர்ச்சிகரமான property listing உருவாக்குங்கள். உள்ளூர் வசதிகள் மற்றும் connectivity பற்றி எழுதுங்கள்.",
+  "prompts.app_review": "Food delivery service-க்கு விரிவான app store review எழுதுங்கள். தமிழ் உணவு மற்றும் delivery அனுபவத்தைப் பற்றி குறிப்பிடுங்கள்.",
+  "prompts.food_order": "உணவகத்திற்கு custom order modification-க்கான நட்பு செய்தி எழுதுங்கள். உள்ளூர் உணவு விருப்பங்களைப் பற்றி குறிப்பிடுங்கள்.",
+  "prompts.course_welcome": "Digital marketing course-ல் சேரும் மாணவர்களுக்கு வரவேற்பு செய்தி எழுதுங்கள். தமிழ் சந்தையின் சூழலில்."
+}

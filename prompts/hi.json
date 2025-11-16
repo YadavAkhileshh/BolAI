@@ -1,0 +1,7 @@
+{
+  "prompts.startup_pitch": "छोटे व्यापारियों के लिए एक fintech startup का 2 मिनट का elevator pitch लिखें। स्थानीय बाजार और भारतीय व्यापार की समस्याओं का जिक्र करें।",
+  "prompts.property_desc": "मेट्रो शहर में 2BHK फ्लैट के लिए आकर्षक property listing बनाएं। स्थानीय सुविधाओं और connectivity का जिक्र करें।",
+  "prompts.app_review": "Food delivery service के लिए विस्तृत app store review लिखें। भारतीय खाने और delivery experience के बारे में बताएं।",
+  "prompts.food_order": "रेस्टोरेंट को custom order modification के लिए दोस्ताना संदेश लिखें। स्थानीय खाने की preferences का जिक्र करें।",
+  "prompts.course_welcome": "Digital marketing course में शामिल होने वाले students के लिए स्वागत संदेश लिखें। भारतीय market के context में।"
+}
